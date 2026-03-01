@@ -45,8 +45,3 @@ The project is not implemented with MVC. It follows a Minimal API structure with
     -Stored Procedures
     -Sample Data
 
-## Developers
-Ece Bayyar
-Burçe Nur Kavak
-Selin Gül Bayrı
-İbrahim Said Akıncı
